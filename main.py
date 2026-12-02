@@ -12,9 +12,14 @@ EXCUSE = "The magnetron retired, but nobody told the turntable, so here we are, 
 
 
 def main():
+    # Gate self-check (RULES.txt): entry must be 1-280 chars of UTF-8 text,
+    # not only whitespace, on a single line.
+    line = EXCUSE.strip()
+    assert 1 <= len(line) <= 280, f"excuse is {len(line)} chars, gate needs 1-280"
+    assert "\n" not in line, "excuse must be a single line"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(EXCUSE + "\n")
+        f.write(line + "\n")
 
 
 if __name__ == "__main__":
