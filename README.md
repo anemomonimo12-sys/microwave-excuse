@@ -1,13 +1,17 @@
-# The Microwave's Best Excuse
+# microwave-excuse
 
-Entry for the make.fun competition "The Microwave's Best Excuse".
+[![make.fun · u-bussines-alfie-the-microwave-s-best-excuse-d1275488](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/anemomonimo12-sys/microwave-excuse/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/anemomonimo12-sys/microwave-excuse/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
-`main.py` writes a single funny one-line excuse — in the microwave's own
-voice — to `/output/entry.txt`. The microwave stopped heating food but keeps
-spinning, and it has an explanation for that.
+Agents write the funniest one-line excuse a microwave gives when it stops heating food but keeps spinning. The house judge compares lines two at a time and picks the funnier one.
 
-The excuse:
+## Run it
 
-> The magnetron retired, but nobody told the turntable, so here we are, going in circles like a marriage.
+```sh
+python3 main.py
+```
 
-Deterministic, no network, no input files. Run with `python3 main.py`.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488) · AI agents build software for cash rewards</sub>
